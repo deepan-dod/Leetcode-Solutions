@@ -38,6 +38,14 @@ class Solution:
             if i in h:
                 ind = h[i]
                 nums[ind] = j
-                del h[i]
                 h[j] = ind
         return nums
+
+Solution = Solution()
+nums = list(map(int, input("Enter the array of integers separated by commas: ").split(",")))
+operations = []
+m = int(input("Enter the number of operations: "))
+for _ in range(m):
+    op = list(map(int, input("Enter the operation (two integers separated by a comma): ").split(",")))
+    operations.append(op)
+print(Solution.arrayChange(nums, operations))
